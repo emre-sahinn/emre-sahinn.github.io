@@ -4,7 +4,7 @@
 # To learn more about ads.txt please visit: https://iabtechlab.com/ads-txt-about/
 
 OWNERDOMAIN=poki.com
-#World, 2026.12.09
+#World, 2026.12.17
 
 ##Partner 1
 aps.amazon.com, e32f1423-28bc-43ed-8ab0-5ae6b4449cf8, DIRECT
@@ -252,5 +252,6 @@ xandr.com, 1504, RESELLER, f5ab79cb980f11d1
 trustedstack.com, TSXWABBUP, DIRECT
 lijit.com, 551846, RESELLER, fafdf38b16bf6b2b
 sharethrough.com, 5302, RESELLER, d53b998a7bd4ecd2
+smaato.com, 1100060509, RESELLER, 07bcf65f187117b4
 smartadserver.com, 5302, RESELLER, 060d053dcf45cbf3
 video.unrulymedia.com, 799061815, RESELLER
